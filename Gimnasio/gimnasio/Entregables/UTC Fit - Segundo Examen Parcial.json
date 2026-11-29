@@ -1,0 +1,522 @@
+{
+  "info": {
+    "_postman_id": "af90ee24-203e-4f2e-98b6-01f75f63913e",
+    "name": "UTC Fit - Segundo Examen Parcial",
+    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60361463",
+    "_collection_link": "https://go.postman.co/collection/60361463-af90ee24-203e-4f2e-98b6-01f75f63913e?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Registrar socio",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"carnet\": \"SOC006\",\r\n    \"nombre\": \"Nuevo Socio\",\r\n    \"membresia\": \"BASICA\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/socios",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "socios"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Listar socios",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Listar clases",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/clases",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clases"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Buscar clase por ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/clases/6b048e99902b47ca3e22bd7c",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clases",
+            "6b048e99902b47ca3e22bd7c"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Registrar clase",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nombre\": \"Yoga Examen\",\r\n    \"tipo\": \"YOGA\",\r\n    \"instructor\": \"Carlos\",\r\n    \"horario\": \"Domingo 9:00 AM\",\r\n    \"cupoMaximo\": 15\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/clases",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clases"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Actualizar clase",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nombre\": \"Spinning Actualizado\",\r\n    \"tipo\": \"SPINNING\",\r\n    \"instructor\": \"Edgar\",\r\n    \"horario\": \"Domingo 10:00 AM\",\r\n    \"cupoMaximo\": 25\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/clases/6b04e766127cea8a627eef63",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clases",
+            "6b04e766127cea8a627eef63"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Eliminar clase",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/clases/6b04f91ee29469fae001145e",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clases",
+            "6b04f91ee29469fae001145e"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Reservar clase",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/clases/6b04e45d2d1289baee31ca8a/reservas/SOC002",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clases",
+            "6b04e45d2d1289baee31ca8a",
+            "reservas",
+            "SOC002"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Cancelar reserva",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/clases/6b04e45d2d1289baee31ca8a/reservas/SOC002",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clases",
+            "6b04e45d2d1289baee31ca8a",
+            "reservas",
+            "SOC002"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Clases disponibles",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/clases/disponibles",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clases",
+            "disponibles"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Top clases mas llenas",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Estadísticas de ocupación",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "E1 - Reservar clase llena",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "E2 - Reserva duplicada",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "E3 - Socio inexistente",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "E4 - Cupo mayor a 30",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nombre\": \"Clase invalida\",\r\n    \"tipo\": \"YOGA\",\r\n    \"instructor\": \"Prueba\",\r\n    \"horario\": \"Lunes 8:00 AM\",\r\n    \"cupoMaximo\": 31\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/clases",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clases"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "E5 - Cupo menor a 1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "E6 - Actualizar cupo insuficiente",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nombre\": \"Yoga Matutino\",\r\n    \"tipo\": \"YOGA\",\r\n    \"instructor\": \"Carlos Ramirez\",\r\n    \"horario\": \"Martes 8:00 AM\",\r\n    \"cupoMaximo\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/clases/6b048e99902b47ca3e22bd7c",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clases",
+            "6b048e99902b47ca3e22bd7c"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "E7 - Eliminar clase con reservas",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/clases/6b048e99902b47ca3e22bd7c",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clases",
+            "6b048e99902b47ca3e22bd7c"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "E8 - Tipo de clase inválido",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nombre\": \"Clase Pilates\",\r\n    \"tipo\": \"PILATES\",\r\n    \"instructor\": \"Prueba\",\r\n    \"horario\": \"Lunes 10:00 AM\",\r\n    \"cupoMaximo\": 10\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/clases",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clases"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "E9 - Membresía sin tarifa",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/clases/6b048e99902b47ca3e22bd7c/reservas/SOC005",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clases",
+            "6b048e99902b47ca3e22bd7c",
+            "reservas",
+            "SOC005"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "E10 - Clase inexistente",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/clases/000000000000000000000000/reservas/SOC001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clases",
+            "000000000000000000000000",
+            "reservas",
+            "SOC001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "E11 - Reserva inexistente",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/clases/6b048e99902b47ca3e22bd7c/reservas/SOC002",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clases",
+            "6b048e99902b47ca3e22bd7c",
+            "reservas",
+            "SOC002"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "E12 - Socio duplicado",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"carnet\": \"SOC001\",\r\n    \"nombre\": \"Juan Perez\",\r\n    \"membresia\": \"PREMIUM\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/socios",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "socios"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
